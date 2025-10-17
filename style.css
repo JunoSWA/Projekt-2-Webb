@@ -1,0 +1,176 @@
+*{box-sizing: border-box;}
+
+.startpage {
+    background-image: url(road.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.header-1 {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.header-2 {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.header-center {
+    text-align: center;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    height: 50vh;
+}
+
+.header-left-1 {
+    text-align: left;
+    width: 10vw;
+    margin: 0;
+    padding-left: 1vw;
+    padding-top: 3vh;
+    height: 10vh;
+}
+
+.header-center-1 {
+    text-align: center;
+    width: 77vw;
+    margin: 0;
+    padding: 0;
+    height: 10vh;
+}
+
+.header-right-1 {
+    text-align: right;
+    width: 10vw;
+    margin-right: 0;
+    padding-top: 3vh;
+    padding-right:0;
+    height: 10vh;
+}
+
+.header-left-2 {
+    text-align: left;
+    width: 14vw;
+    margin: 0;
+    padding-left: 1vw;
+    padding-top: 3vh;
+    height: 10vh;
+}
+
+.header-center-2 {
+    text-align: center;
+    width: 69vw;
+    margin: 0;
+    padding: 0;
+    height: 10vh;
+}
+
+.header-right-2 {
+    text-align: right;
+    width: 14vw;
+    margin: 0;
+    padding-top: 3vh;
+    padding-right:0;
+    height: 10vh;
+    
+}
+.main-link-1 {
+    text-align: center;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    height: 10vh;
+    
+}
+.main-link-2 {
+    text-align: center;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    height: 10vh;
+    
+}
+
+.img-1 {
+    justify-content: space-evenly;
+    margin: 0;
+    padding: 0;
+}
+
+.img-1-1 {
+    height: 85vh;
+    width: 49vw;
+
+}
+.img-1-2 {
+    height: 85vh;
+    width: 49vw;
+
+}
+
+.img-2 {
+    justify-content: space-evenly;
+    margin: 0;
+    padding: 0;
+}
+.img-2-1 {
+    height: 85vh;
+    width: 48vw;
+    margin-left: 1vw;
+}
+
+.img-2-2 {
+    height: 85vh;
+    width: 47vw;
+    margin-left: 1vw;
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: 1vh;
+}
+
+.startheader {
+    color: aliceblue;
+    font-size: 40px;
+    margin-top: 3vh;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: large;
+}
+
+.links {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 8vw;
+
+}
+
+.link-1 {
+    color: aliceblue;
+    font-size: 25px;
+}
+
+.link-2 {
+    color: aliceblue;
+    font-size: 25px;
+    padding-right: 4vw;
+}
+
+a:hover {
+    color: blueviolet;
+}
